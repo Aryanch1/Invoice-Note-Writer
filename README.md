@@ -7,3 +7,5 @@ Writes the small notes that travel with invoices for a small business: a polite 
 Use the `/invoice-note-writer` command followed by the details the skill needs, or say "Write a payment reminder note" or "Thank you note for an invoice payment".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
